@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-07T11:06:20 IST" name="ParallelBrowserSuite" finished-at="2025-11-07T11:08:08 IST" duration-ms="108391">
+    <groups>
+    </groups>
+    <test started-at="2025-11-07T11:06:20 IST" name="BraveTest" finished-at="2025-11-07T11:07:15 IST" duration-ms="54661">
+      <class name="com.devops.parallel.TutorialTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.devops.parallel.TutorialTest@22a637e7]" started-at="2025-11-07T11:06:18 IST" name="beforeSuite" finished-at="2025-11-07T11:06:20 IST" duration-ms="1689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.devops.parallel.TutorialTest@22a637e7]" started-at="2025-11-07T11:06:20 IST" name="setUp" finished-at="2025-11-07T11:06:23 IST" duration-ms="3189" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[brave]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="runTutorialFlow()[pri:0, instance:com.devops.parallel.TutorialTest@22a637e7]" started-at="2025-11-07T11:06:23 IST" name="runTutorialFlow" finished-at="2025-11-07T11:07:15 IST" duration-ms="51421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTutorialFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.devops.parallel.TutorialTest@22a637e7]" started-at="2025-11-07T11:07:15 IST" name="tearDown" finished-at="2025-11-07T11:07:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.devops.parallel.TutorialTest -->
+    </test> <!-- BraveTest -->
+    <test started-at="2025-11-07T11:06:20 IST" name="ChromeTest" finished-at="2025-11-07T11:08:08 IST" duration-ms="108391">
+      <class name="com.devops.parallel.TutorialTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.devops.parallel.TutorialTest@5e316c74]" started-at="2025-11-07T11:06:20 IST" name="setUp" finished-at="2025-11-07T11:06:23 IST" duration-ms="2778" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="runTutorialFlow()[pri:0, instance:com.devops.parallel.TutorialTest@5e316c74]" started-at="2025-11-07T11:06:23 IST" name="runTutorialFlow" finished-at="2025-11-07T11:08:08 IST" duration-ms="105567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTutorialFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.devops.parallel.TutorialTest@5e316c74]" started-at="2025-11-07T11:08:08 IST" name="tearDown" finished-at="2025-11-07T11:08:08 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.devops.parallel.TutorialTest -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- ParallelBrowserSuite -->
+</testng-results>

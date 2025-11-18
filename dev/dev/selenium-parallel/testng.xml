@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParallelBrowserSuite" parallel="tests" thread-count="2">
+  <test name="ChromeTest">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.devops.parallel.TutorialTest"/>
+    </classes>
+  </test>
+
+  <test name="BraveTest">
+    <parameter name="browser" value="brave"/>
+    <classes>
+      <class name="com.devops.parallel.TutorialTest"/>
+    </classes>
+  </test>
+</suite>
